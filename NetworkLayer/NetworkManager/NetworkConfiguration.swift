@@ -21,7 +21,7 @@ struct NetworkConfiguration {
     }
     
     static let `default` = NetworkConfiguration(
-        baseURL: "https://jsonplaceholder.typicode.com",
+        baseURL: Constants.baseURL,
         timeoutInterval: 30.0,
         headers: [
             "Content-Type": "application/json",

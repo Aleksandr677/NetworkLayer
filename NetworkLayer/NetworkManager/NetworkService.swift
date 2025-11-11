@@ -22,7 +22,7 @@ final class NetworkService: NetworkServiceProtocol {
         self.session = URLSession(configuration: sessionConfiguration)
     }
     
-    // Method that uses an endpoint and base url
+    // Method that uses an endpoint and a base url
     func request<T: Codable>(endpoint: String,
                              method: HTTPMethod,
                              parameters: [String : Any]?,
